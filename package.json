@@ -1,0 +1,17 @@
+{
+  "name": "assignment",
+  "version": "1.0.0",
+  "description": "Automated backend test suite for the SignSetu Video Caption Processing Pipeline assignment.",
+  "main": "src/lib/api-client.js",
+  "scripts": {
+    "test": "node --test --test-concurrency=1",
+    "test:verbose": "node --test --test-concurrency=1 --test-reporter=spec"
+  },
+  "keywords": [],
+  "author": "pulki",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "vitest": "^4.1.7"
+  }
+}
